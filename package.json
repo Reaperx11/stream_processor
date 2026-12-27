@@ -5,12 +5,12 @@
   "license": "ISC",
   "author": "Nicolás Albornoz",
   "type": "module",
-  "main": "index.js",
+  "main": "src/buffer.ts",
   "scripts": {
     "build": "tsc",
     "typecheck": "tsc --noEmit",
     "dev": "tsc --watch",
-    "start": "node dist/index.js"
+    "start": "node dist/buffer.js"
   },
   "devDependencies": {
     "@types/node": "^26.6.12",
