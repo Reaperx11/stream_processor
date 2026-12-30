@@ -6,11 +6,14 @@
   "author": "Nicolás Albornoz",
   "type": "module",
   "main": "src/buffer.ts",
+  "imports": {
+    "#assets/*": "./assets/*"
+  },
   "scripts": {
     "build": "tsc",
     "typecheck": "tsc --noEmit",
     "dev": "tsc --watch",
-    "start": "node dist/buffer.js"
+    "start": "node dist/file-detector.js"
   },
   "devDependencies": {
     "@types/node": "^26.6.12",
